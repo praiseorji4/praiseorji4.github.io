@@ -5,8 +5,8 @@
 ubot is a four-wheel differential-drive mobile robot I designed and built as a low-cost autonomous navigation research platform. It maps real indoor environments with 2D LiDAR SLAM, navigates to goals autonomously with the Nav2 stack, and runs closed-loop motor control across a custom serial bridge between a Raspberry Pi and an ESP32 — with a matching Gazebo simulation for development away from the hardware.
 
 <figure markdown>
-  ![ubot drive train system diagram](../assets/ubot/drive_train.jpg){ width="600" }
-  <figcaption>Drive train system: an ESP32 (WROOM-32S) drives dual BTS7960 H-bridges and 4× JGB-520 geared motors, with encoder feedback on the 3.3 V rail</figcaption>
+  ![The assembled ubot robot](../assets/ubot/real_robot.jpg){ width="480" }
+  <figcaption>The assembled robot at the Unilag Design Studio — LD19 LiDAR on top, camera housing at the front</figcaption>
 </figure>
 
 ---
@@ -69,6 +69,11 @@ graph TD
 The workspace is organised as four first-party packages — `ubot_description` (URDF/xacro model), `ubot_control` (the C++ hardware interface), `ubot_bringup` (launch files and tuned configs), and `ubot_debugger` (PID telemetry tooling) — plus vendored sensor drivers and the ESP32 firmware.
 
 <div class="grid" markdown>
+
+<figure markdown>
+  ![ubot drive train system diagram](../assets/ubot/drive_train.jpg){ width="380" }
+  <figcaption>Drive train system: an ESP32 (WROOM-32S) drives dual BTS7960 H-bridges and 4× JGB-520 geared motors, with encoder feedback on the 3.3 V rail</figcaption>
+</figure>
 
 <figure markdown>
   ![Drive train power supply diagram](../assets/ubot/drive_train_power.jpg){ width="380" }

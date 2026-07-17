@@ -1,6 +1,8 @@
 site_name: Onyenweaku Chibueze
 site_description: Robotics & Machine Learning — portfolio of Onyenweaku Chibueze
 site_url: https://praiseorji4.github.io/
+repo_url: https://github.com/praiseorji4/praiseorji4.github.io
+repo_name: praiseorji4/praiseorji4.github.io
 docs_dir: docs
 
 theme:
