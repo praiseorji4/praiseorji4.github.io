@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chibueze Onyenweaku</title>
+  <meta name="description" content="Chibueze Onyenweaku: robot perception on low-cost hardware. Research assistant, University of Lagos; graduate researcher, MLC Nigeria.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+
+  <header class="intro">
+    <div class="intro-text">
+      <h1>Chibueze Onyenweaku</h1>
+      <p>
+        I'm a research assistant at the University of Lagos and a graduate researcher at
+        MLC Nigeria, working on perception for robots built from
+        low-cost hardware. My recent work detects occlusion using only a monocular camera.
+        I lead Kaelith at the UNILAG Design Studio and the Autonomous Robotics Team at NitHub.
+      </p>
+      <p>
+        I received my B.Sc. in Systems Engineering from the University of Lagos with First Class honours,
+        ranked first of 56. I am applying to PhD programs for Fall 2027.
+      </p>
+      <p class="links">
+        <a href="https://github.com/praiseorji4">GitHub</a>
+        <span aria-hidden="true">/</span>
+        <a href="files/Onyenweaku_Chibueze_CV.pdf">CV</a>
+        <!-- TODO: add once available
+        <span aria-hidden="true">/</span> <a href="LINKEDIN_URL">LinkedIn</a>
+        <span aria-hidden="true">/</span> <a href="SCHOLAR_URL">Google Scholar</a>
+        -->
+      </p>
+      <p class="email">praiseorji4 at gmail dot com</p>
+    </div>
+    <!-- TODO: headshot. Save as images/photo.jpg, then uncomment.
+    <div class="intro-photo"><img src="images/photo.jpg" alt="Chibueze Onyenweaku"></div>
+    -->
+  </header>
+
+  <nav class="filters" aria-label="Sections">
+    <button type="button" data-filter="highlight">Highlights</button>
+    <button type="button" data-filter="publication">Publications</button>
+    <button type="button" data-filter="project">Projects</button>
+    <button type="button" data-filter="misc">Misc</button>
+  </nav>
+
+  <section class="list">
+
+    <!-- ============ Highlights (newest first) ============ -->
+    <div class="item" data-category="highlight">
+      <p class="date">Sep 2026</p>
+      <p>"Occlusion for Free" accepted at the NeurIPS 2026 Workshop on Global South AI.</p>
+    </div>
+    <div class="item" data-category="highlight">
+      <p class="date">Sep 2026</p>
+      <p>Extended occlusion paper submitted to ICRA 2027.</p>
+    </div>
+    <div class="item" data-category="highlight">
+      <p class="date">2026</p>
+      <p>Book chapter on AI for network intrusion detection accepted in the CRC Press <i>Handbook of Artificial Intelligence in Green 6G Wireless Communications</i>.</p>
+    </div>
+    <!-- TODO: Kaelith start date
+    <div class="item" data-category="highlight">
+      <p class="date">MON YYYY</p>
+      <p>Started leading Kaelith at the UNILAG Design Studio.</p>
+    </div>
+    -->
+    <div class="item" data-category="highlight">
+      <p class="date">Oct 2025</p>
+      <p>Started leading the Autonomous Robotics Team at NitHub.</p>
+    </div>
+    <div class="item" data-category="highlight">
+      <p class="date">Sep 2025</p>
+      <p>Joined MLC Nigeria as a graduate researcher in computer vision for autonomous robots.</p>
+    </div>
+    <div class="item" data-category="highlight">
+      <p class="date">2024</p>
+      <p>B.Sc. in Systems Engineering, University of Lagos: First Class, ranked 1/56.</p>
+    </div>
+
+    <!-- ============ Publications ============ -->
+    <div class="item entry" data-category="publication">
+      <div class="thumb"><img src="images/occlusion_for_free.jpg" alt="A heavily occluded pedestrian: the image crop, monocular depth inside the box, and the pixels sampled for metric depth."></div>
+      <div class="desc">
+        <h3>Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues</h3>
+        <p class="authors"><b>C. P. Onyenweaku</b>, T. Adele, S. O. Abdulkareem, O. H. Eje</p>
+        <p class="venue">NeurIPS 2026 Workshop on Global South AI: Rethinking AI for and from the Global South</p>
+        <p class="actions">
+          <a href="https://github.com/praiseorji4/Occlusion">Code</a>
+          <!-- TODO: <span>&bull;</span> <a href="files/occlusion_for_free.pdf">PDF</a> -->
+        </p>
+        <p class="tldr">A training-free, label-free occlusion detector for camera-only robots: when the distance implied by a person's apparent height disagrees with monocular metric depth, the person is likely occluded. AUC 0.909 for heavy occlusion on KITTI.</p>
+      </div>
+    </div>
+
+    <div class="item entry" data-category="publication">
+      <div class="thumb"><img src="images/occlusion_icra.png" alt="System diagram: a YOLO detector and Depth Anything V2 feed apparent-height and depth-in-box estimates; their divergence raises an occlusion flag for the planner."></div>
+      <div class="desc">
+        <h3>Occlusion-Aware Object Detection for Autonomous Robots Using Monocular Depth Estimation</h3>
+        <p class="authors"><b>C. P. Onyenweaku</b>, T. Adele, S. O. Abdulkareem, O. H. Eje</p>
+        <p class="venue">IEEE International Conference on Robotics and Automation (ICRA) 2027, under review</p>
+      </div>
+    </div>
+
+    <!-- TODO: needs a figure and the pre-registration link
+    <div class="item entry" data-category="publication">
+      <div class="thumb"><img src="images/sensor_buy.png" alt=""></div>
+      <div class="desc">
+        <h3>What Does Each Sensor Buy?</h3>
+        <p class="authors"><b>C. P. Onyenweaku</b>, ...</p>
+        <p class="venue">In preparation</p>
+        <p class="actions"><a href="PREREG_URL">Pre-registration</a></p>
+      </div>
+    </div>
+    -->
+
+    <div class="item entry no-thumb" data-category="publication">
+      <div class="desc">
+        <h3>Artificial Intelligence for Sustainable Wireless Systems Management: Examining Network Intrusion Detection</h3>
+        <p class="authors">C. O. Folorunso, O. F. Odeyinka, W. A. Raheem, O. Ipinnimo, L. A. Akinyemi, <b>C. P. Onyenweaku</b></p>
+        <p class="venue">Chapter 9 in <i>Handbook of Artificial Intelligence in Green 6G Wireless Communications</i>, CRC Press, 2027</p>
+      </div>
+    </div>
+
+    <!-- ============ Projects ============ -->
+    <div class="item entry" data-category="project">
+      <div class="thumb"><img src="images/ubot.jpg" alt="ubot, a white and black four-wheel robot with a LiDAR on top, on a table at the UNILAG Design Studio."></div>
+      <div class="desc">
+        <h3>ubot: Autonomous Indoor Navigation Robot</h3>
+        <p class="venue">ROS 2 &middot; C++ &middot; ESP32 &middot; Nav2 &middot; SLAM Toolbox</p>
+        <p class="tldr">A four-wheel differential-drive robot built from scratch: a custom ros2_control hardware interface in C++, ESP32 PID motor firmware, 2D LiDAR SLAM and Nav2 autonomy. It has mapped and navigated five real indoor environments.</p>
+      </div>
+    </div>
+
+    <!-- TODO: each project needs a real photo, GIF or plot before it goes live.
+    Low-cost mobile manipulator (SO-101-class arm, ROS 2): robot platform, on-robot perception, real-world evaluation.
+    AVISO: mecanum-drive crop-row inspection robot (ROS 2, slam_toolbox, Nav2, YOLO weed / plant-health detection).
+    Horizon benchmarks: plot + code + OSF link.
+    Waste-bin robot: https://github.com/praiseorji4/waste_bin_ros
+    -->
+
+    <!-- ============ Misc ============ -->
+    <div class="item" data-category="misc">
+      <p class="date">Teaching</p>
+      <p>Teaching assistant, Control Systems and Digital Image Processing, University of Lagos.</p>
+      <p>Instructor, ASAP robotics program, NitHub.</p>
+    </div>
+    <div class="item" data-category="misc">
+      <p class="date">Mentoring and leadership</p>
+      <p>Lead, Autonomous Robotics Team, NitHub (2025&ndash;present): mentoring 20+ students in autonomous robotics and embedded vision.</p>
+      <p>Lead, Kaelith, UNILAG Design Studio.</p>
+      <p>Supervising student and thesis projects, University of Lagos.</p>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    Layout inspired by <a href="https://andyzeng.github.io/">Andy Zeng's website</a>.
+  </footer>
+</main>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filters button');
+    var items = document.querySelectorAll('.list .item');
+    var KEY = 'site-filter';
+
+    function show(category) {
+      items.forEach(function (el) { el.hidden = el.dataset.category !== category; });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.filter === category));
+      });
+      try { localStorage.setItem(KEY, category); } catch (e) {}
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { show(b.dataset.filter); });
+    });
+
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    var valid = Array.prototype.some.call(buttons, function (b) { return b.dataset.filter === saved; });
+    show(valid ? saved : 'highlight');
+  })();
+</script>
+</body>
+</html>
