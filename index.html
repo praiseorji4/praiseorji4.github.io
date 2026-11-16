@@ -53,6 +53,10 @@
     <!-- ============ Highlights (newest first) ============ -->
     <div class="item" data-category="highlight">
       <p class="date">Nov 2026</p>
+      <p>The mobile base of my home mobile manipulator is complete in simulation: drive, EKF, SLAM and Nav2 (<a href="https://github.com/praiseorji4/horizon_robot">code</a>).</p>
+    </div>
+    <div class="item" data-category="highlight">
+      <p class="date">Nov 2026</p>
       <p>"Occlusion for Free" is now on <a href="https://arxiv.org/abs/2611.06899">arXiv</a>.</p>
     </div>
     <div class="item" data-category="highlight">
@@ -121,6 +125,15 @@
     </div>
 
     <!-- ============ Projects ============ -->
+    <div class="item entry no-thumb" data-category="project">
+      <div class="desc">
+        <h3>Low-Cost Mobile Manipulator for Home Robotics (in progress)</h3>
+        <p class="venue">ROS 2 Jazzy and Lyrical &middot; Gazebo &middot; ros2_control &middot; SLAM Toolbox &middot; Nav2 MPPI &middot; SO-101-class arm</p>
+        <p class="actions"><a href="https://github.com/praiseorji4/horizon_robot">Code</a></p>
+        <p class="tldr">A four-wheel mobile base carrying an SO-101-class arm, built for manipulation in homes. The mobile base is complete in simulation. One launch file switches between skid-steer and mecanum drive and between Gazebo's drive plugin and ros2_control. It fuses wheel odometry with the IMU in an EKF, maps a 10&nbsp;m &times; 10&nbsp;m room with SLAM Toolbox and navigates it with Nav2's MPPI controller. Next: integrating the arm. Simulation videos and metrics coming soon.</p>
+      </div>
+    </div>
+
     <div class="item entry" data-category="project">
       <div class="thumb"><img src="images/horizon_robot.jpg" alt="The Horizon baseline robot, white and black with a LiDAR on top, on a table at the UNILAG Design Studio."></div>
       <div class="desc">
