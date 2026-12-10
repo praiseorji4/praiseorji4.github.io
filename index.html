@@ -20,11 +20,11 @@
         I'm a research assistant at the University of Lagos and a graduate researcher at
         MLC Nigeria, working on perception for robots built from
         low-cost hardware. My recent work detects occlusion using only a monocular camera.
-        I lead <a href="https://www.linkedin.com/company/kaelith/">Kaelith</a> at the UNILAG Design Studio and the Autonomous Robotics Team at NitHub.
+        I lead <a href="https://www.kaelithrg.com/">Kaelith</a> at the UNILAG Design Studio and the Autonomous Robotics Team at NitHub.
       </p>
       <p>
-        I received my B.Sc. in Systems Engineering from the University of Lagos with First Class honours,
-        ranked first of 56. I am applying to PhD programs for Fall 2027.
+        I received my B.Sc. in Systems Engineering from the University of Lagos with First Class honours.
+        I am applying to PhD programs for Fall 2027.
       </p>
       <p class="links">
         <a href="https://github.com/praiseorji4">GitHub</a>
@@ -73,7 +73,7 @@
     </div>
     <div class="item" data-category="highlight">
       <p class="date">Jan 2026</p>
-      <p>Started leading <a href="https://www.linkedin.com/company/kaelith/">Kaelith</a> at the UNILAG Design Studio.</p>
+      <p>Started leading <a href="https://www.kaelithrg.com/">Kaelith</a> at the UNILAG Design Studio.</p>
     </div>
     <div class="item" data-category="highlight">
       <p class="date">Oct 2025</p>
@@ -85,7 +85,7 @@
     </div>
     <div class="item" data-category="highlight">
       <p class="date">2024</p>
-      <p>B.Sc. in Systems Engineering, University of Lagos: First Class, ranked 1/56.</p>
+      <p>B.Sc. in Systems Engineering, University of Lagos: First Class honours.</p>
     </div>
 
     <!-- ============ Publications ============ -->
@@ -144,16 +144,69 @@
       </div>
     </div>
 
+    <div class="item entry" data-category="project">
+      <div class="thumb"><img src="images/lagos_transfer.png" alt="Bar chart of pedestrian mAP50. Trained on KITTI: 0.88 on its own test set, 0.45 on Lagos streets. Trained on CityPersons: 0.72 on its own test set, 0.74 on Lagos streets."></div>
+      <div class="desc">
+        <h3>Pedestrian Detection in Lagos Street Scenes</h3>
+        <p class="venue">MLC Nigeria &middot; part of the occlusion project &middot; YOLOv8 &middot; KITTI &middot; CityPersons</p>
+        <p class="tldr">I recorded Lagos street and market footage and annotated 350 frames (1,290 pedestrians). A detector trained on KITTI (German roads) loses about half its accuracy there, while one trained on CityPersons (crowded city scenes) holds up: the training data matters more than the model. Across 81 detector checkpoints on KITTI and CityPersons, occlusion augmentation, depth fusion and attention gave no measurable gain on unseen data.</p>
+      </div>
+    </div>
+
+    <div class="item entry" data-category="project">
+      <div class="thumb"><img src="images/continuum_cad.jpg" alt="CAD render of a vertical tendon-driven continuum arm: a rod through six spacer disks, with stepper motors and an electronics box at the base."></div>
+      <div class="desc">
+        <h3>Tendon-Driven Continuum Robot: Simulation and Prototype Design</h3>
+        <p class="venue">Python &middot; MuJoCo &middot; kinematics &middot; closed-loop control</p>
+        <p class="tldr">A reimplementation of the tendon-driven continuum robot of Geng et al. (ICSI 2018): kinematics, a MuJoCo elastic-rod model of the arm, a sensor model and a closed-loop controller. Closed-loop tracking reaches 1.45 mm RMS error (the paper reports under 2 mm). Along the way I found two errors in the paper's equations and added the singularity handling it lacks. With webcam-grade ArUco sensing, the paper's feedback gain sits near instability, so on a low-cost rig the sensor, not the controller, limits accuracy. A 240 mm prototype with three stepper-driven tendons is designed.</p>
+      </div>
+    </div>
+
+    <div class="item entry" data-category="project">
+      <div class="thumb"><img src="images/egg_counter.jpg" alt="Bar chart: eggs counted twice. Following each egg gives about 54 double counts with a good camera and 177 with a mediocre one; watching each place on the rail gives none."></div>
+      <div class="desc">
+        <h3>Egg Counter for a Poultry Farm (in development)</h3>
+        <p class="venue">Raspberry Pi 5 &middot; YOLO26n &middot; fixed camera</p>
+        <p class="tldr">A camera watches the rail where eggs collect, counts every egg laid and logs every collection. Counting eggs by their place on the rail, instead of tracking each egg, gave zero double counts in simulated footage, against up to 177 for tracking. Cutting the rail into strips and retraining on small eggs raised the share of eggs found from 18% to 85% with half the computing work. Tested so far on public photos and simulated footage; the farm camera is next.</p>
+      </div>
+    </div>
+
+    <div class="item entry" data-category="project">
+      <div class="thumb"><img src="images/asapbot.jpg" alt="Labelled diagram of asapbot, the two-wheeled teaching robot: base link, two wheels, two casters, a lidar mount and a lidar."></div>
+      <div class="desc">
+        <h3>Hands-On ROS 2 Course Kits</h3>
+        <p class="venue">ASAP programme, NitHub &middot; ROS 2 Jazzy &middot; instructor</p>
+        <p class="actions">
+          <a href="https://github.com/praiseorji4/asap-ros2-basics">ROS 2 basics</a>
+          <span>&bull;</span>
+          <a href="https://github.com/praiseorji4/asap-ros2-urdf">Robot modelling</a>
+        </p>
+        <p class="tldr">Class kits for a ROS 2 course I teach at NitHub to about 34 learners from embedded and IoT backgrounds. They cover nodes, topics, custom interfaces, services, actions and launch files, then robot modelling with URDF, Xacro, RViz and TF. Each kit has starter code, tested step-by-step solutions, setup-check scripts and a cheat sheet.</p>
+      </div>
+    </div>
+
+    <div class="item entry no-thumb" data-category="project">
+      <div class="desc">
+        <h3>Earlier ROS 2 Mobile Robots</h3>
+        <p class="venue">Raspberry Pi 5 &middot; LiDAR &middot; IMU &middot; ESP32</p>
+        <p class="actions"><a href="https://github.com/praiseorji4/waste_bin_ros">Waste-bin robot code</a></p>
+        <p class="tldr">A 4WD research platform, a waste-bin robot and an inspection robot, with EKF sensor fusion, YOLO-family perception on edge hardware and ESP32 firmware. Before these, an indoor navigation robot with LiDAR mapping, encoder odometry and PID motor control.</p>
+      </div>
+    </div>
+
     <!-- ============ Misc ============ -->
     <div class="item" data-category="misc">
       <p class="date">Teaching</p>
       <p>Teaching assistant, Control Systems and Digital Image Processing, University of Lagos.</p>
-      <p>Instructor, ASAP robotics program, NitHub.</p>
+      <p>Instructor, ASAP robotics programme, NitHub: hands-on ROS 2 course (<a href="https://github.com/praiseorji4/asap-ros2-basics">kits</a>).</p>
     </div>
+    <div class="item" data-category="misc">
+      <p class="date">Open source</p>
+      <p><a href="https://github.com/praiseorji4/dht11_ros">dht11_ros</a>: ROS 2 Jazzy driver for a DHT11 temperature and humidity sensor on an Arduino, with a simulator that publishes the same topics.</p>    </div>
     <div class="item" data-category="misc">
       <p class="date">Mentoring and leadership</p>
       <p>Lead, Autonomous Robotics Team, NitHub (2025&ndash;present): mentoring 20+ students in autonomous robotics and embedded vision.</p>
-      <p>Lead, <a href="https://www.linkedin.com/company/kaelith/">Kaelith</a>, UNILAG Design Studio (2026&ndash;present).</p>
+      <p>Lead, <a href="https://www.kaelithrg.com/">Kaelith</a>, UNILAG Design Studio (2026&ndash;present).</p>
       <p>Supervising student and thesis projects, University of Lagos.</p>
     </div>
 
